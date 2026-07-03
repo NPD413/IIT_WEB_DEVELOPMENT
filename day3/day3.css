@@ -1,0 +1,123 @@
+/* span{
+    width:200px;
+    height:150px;
+    background-color: azure;
+    display: inline-block;
+}
+.span{
+    background-color: aqua;
+}
+#span{
+    background-color: blue;
+}
+span{
+    background-color: red!important;
+} */
+
+/* .parent{
+    background-color:red;
+    width:100vh;
+    height:50vw;
+}
+.child{
+    background-color: black;
+    width:52%;
+    height:50%
+} */
+
+/* .parent{
+    font-size: 20px;
+    width:800px;
+    height:700px;
+    background-color: red;
+}
+.child{
+    background-color: brown;
+    width:40rem;
+    height:10em;
+} */
+/* a{
+    display: inline-block;
+    border: 2px solid black;
+    color: black;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10%;
+    transition: background-color 1s, opacity 0.15s;
+}
+
+a:hover{
+    background-color: red;
+    opacity: 0.8;
+    border-radius: 10%;
+} */
+ /* *{
+    padding:0;
+    margin:0;
+ }
+div{
+    width:200px;
+    height:200px;
+    background-color: brown;
+    position:relative;
+    top:20px;
+    right:30px;
+
+}
+ p{margin-top:30px;font-size:2rem;}
+
+.badge{
+text-align:center;
+    font-size: 3rem;
+    background-color: brown;
+    padding:3px;
+    display:inline-block;
+    width:40px;
+    height:30px;
+
+} */
+/* .parent{
+    background-color: blue;
+    width:50vw;
+    height:80vh;
+}
+.child{
+    background-color: aqua;
+    width:50%;
+    height: 30%;
+    position:relative;
+    top:50%;
+    left:50%;
+} */
+/* .card{
+    position:relative;
+    width: 200px;
+} */
+/* .chat{
+    border:2px solid black;
+    border-radius: 2px;
+    padding:10px;
+    position:fixed;
+    top:20%;
+    right:10%;
+} */
+.red{
+    border:2px solid red;
+    position:relative;
+    width:100vw;
+    height:6vh;
+    background-color: red;
+}
+.blue{
+    position:relative;
+    height:5vh;
+    width:100vw;
+    background-color: blue;
+}
+.green{
+    position:fixed;
+    width:100vw;
+    height:5vh;
+    background-color: green;
+
+}

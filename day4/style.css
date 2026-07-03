@@ -1,0 +1,29 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+a{
+    color:whitesmoke
+}
+body{
+    background-color:#4D5156
+}
+.flex{
+    display:flex;
+}
+header{
+    justify-content: space-between;
+    padding-inline: 40px;
+    padding-block:20px;
+}
+header .left-header ,.right-header{
+    gap:10px;
+}
+footer{
+    justify-content:space-between;
+    padding-inline:40px;
+    padding-block:20px;
+}

@@ -1,0 +1,32 @@
+.box{
+    width: 100px;
+    height:200px;
+    background-color: red;
+    animation:flicker 1s infinite,move 2s linear infinite;
+} 
+@keyframes move{
+    from{
+        transform:translatex(0);
+    }
+    to{
+        transform:translatex(300px);
+    }
+ } 
+
+@keyframes flicker{
+    0%{
+        opacity:1;
+    }
+    25%{
+        opacity:0.3;
+    }
+    50%{
+        opacity:1;
+    }
+    75%{
+        opacity:0.2;
+    }
+    100%{
+        opacity:0.5;
+    }
+}
